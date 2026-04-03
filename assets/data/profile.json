@@ -1,0 +1,130 @@
+{
+  "name": "Muhammad Waqas",
+  "headline": "Mobile App Engineer | Flutter & Dart | AI-Powered Applications | AI Integration | Backend with Node.js | CI/CD | Cloud-Ready Solutions",
+  "heroTitle": "Cloud-ready Flutter applications with AI-focused product thinking.",
+  "location": "Karachi, Sindh, Pakistan",
+  "summary": "Driving innovation in mobile development through Flutter, AI integration, and cloud-ready solutions. With 4+ years of experience, I specialize in building scalable, high-performance applications powered by Flutter & Dart, Node.js backend, RESTful APIs, Firebase, and CI/CD pipelines.\n\nMy expertise lies in blending intelligent AI-driven features such as personalization, automation, and smart recommendations with clean architecture and responsive design to deliver future-ready digital products. I focus on creating solutions that delight users while accelerating business growth.\n\nVision: To shape the next generation of mobile applications where technology adapts, learns, and evolves alongside its users.",
+  "phone": "03121017744",
+  "email": "muhammadwaqasdev0978@gmail.com",
+  "linkedinUrl": "https://www.linkedin.com/in/muhammadwaqasdev/",
+  "whatsAppNumber": "923121017744",
+  "yearsExperience": "5+ years",
+  "topSkills": [
+    "Flutter & Dart (Cross-Platform Development)",
+    "AI-Powered Mobile Applications",
+    "Backend Development with Node.js",
+    "RESTful APIs",
+    "Firebase",
+    "CI/CD Pipelines"
+  ],
+  "certifications": [
+    "Planning and Releasing Software with Jira",
+    "Learning GitHub Actions",
+    "What Is Web3?",
+    "What Is the Metaverse?"
+  ],
+  "experience": [
+    {
+      "company": "Horizon Ventures Pvt Ltd.",
+      "role": "Senior Flutter Developer",
+      "period": "December 2023 - Present",
+      "duration": "2 years 5 months",
+      "location": "Karachi, Sindh, Pakistan"
+    },
+    {
+      "company": "Innovative Network Pvt Ltd",
+      "role": "Senior Flutter Developer",
+      "period": "March 2023 - December 2023",
+      "duration": "10 months",
+      "location": "Karachi"
+    },
+    {
+      "company": "Pocket Systems",
+      "role": "Flutter Developer",
+      "period": "February 2022 - December 2022",
+      "duration": "11 months",
+      "location": "Karachi, Sindh, Pakistan"
+    },
+    {
+      "company": "ParallelSouls",
+      "role": "Mobile Application Developer",
+      "period": "June 2021 - February 2022",
+      "duration": "9 months",
+      "location": "Karachi, Sindh, Pakistan"
+    },
+    {
+      "company": "ParallelSouls",
+      "role": "Mobile App Developer (Intern)",
+      "period": "March 2021 - May 2021",
+      "duration": "3 months",
+      "location": "Karachi, Sindh, Pakistan"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Aptech Pakistan",
+      "degree": "Advance Diploma, Software Engineering",
+      "period": "2018 - 2022"
+    },
+    {
+      "institution": "Virtual University of Pakistan",
+      "degree": "Bachelor's degree, Information Technology",
+      "period": "March 2024"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Saylani",
+      "summary": "A mobile application entry added from your provided project list. This is now part of the dynamic portfolio data and can be refined further with your exact features, responsibilities, and live link.",
+      "stack": [
+        "Flutter",
+        "Firebase",
+        "Mobile App"
+      ],
+      "link": "https://apps.apple.com/de/app/saylani-welfare-int-trust/id6745190169"
+    },
+    {
+      "title": "Ziara",
+      "summary": "Umrah travel platform focused on bookings, accommodation options, visa assistance, and a smoother pilgrimage planning journey. This entry is based on Horizon Ventures public product listings while you have been serving there as Senior Flutter Developer since December 2023.",
+      "stack": [
+        "Flutter",
+        "Travel Platform",
+        "Booking Flows",
+        "Cloud-Ready"
+      ],
+      "link": "https://apps.apple.com/us/app/ziara-co/id6670390742"
+    },
+    {
+      "title": "DataCare",
+      "summary": "A mobile application entry added from your provided project list. This is now part of the dynamic portfolio data and can be refined further with your exact product scope, tech stack, and deployment link.",
+      "stack": [
+        "Flutter",
+        "Firebase",
+        "Cloud-Ready"
+      ],
+      "link": "https://siut.datacare.ai/"
+    },
+    {
+      "title": "SimNurse",
+      "summary": "Healthcare learning platform for ICU nurses built around AI-driven simulations, real-time analytics, and immersive training experiences. This project is inferred from Horizon Ventures public product listings during your current tenure there.",
+      "stack": [
+        "Flutter",
+        "AI Simulations",
+        "Healthcare Training",
+        "Analytics"
+      ],
+      "link": "https://pk.linkedin.com/company/horizon-ventures-private-limited"
+    },
+    {
+      "title": "SOGO Sales & Distribution",
+      "summary": "Sales and distribution mobile application for order creation, shop onboarding, route handling, and inventory-aware workflows. This entry is inferred from a public Google Play listing by Innovative Network, where your LinkedIn profile shows you worked as Senior Flutter Developer from March 2023 to December 2023.",
+      "stack": [
+        "Flutter",
+        "Sales Operations",
+        "Field Force",
+        "Inventory Workflows"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.sogo.app"
+    }
+  ]
+}

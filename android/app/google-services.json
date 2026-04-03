@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046495956046",
+    "project_id": "muhammad-waqas-0978",
+    "storage_bucket": "muhammad-waqas-0978.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046495956046:android:bec2d8f0f5194b0b3a871f",
+        "android_client_info": {
+          "package_name": "com.muhammadwaqas.waqas_portfolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGa0ctTrNUq2zMt97j8P4sbuehXuDW7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
