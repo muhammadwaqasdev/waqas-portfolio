@@ -15,6 +15,7 @@ class PortfolioData {
     required this.headline,
     required this.heroTitle,
     required this.location,
+    required this.photoUrl,
     required this.summary,
     required this.phone,
     required this.email,
@@ -34,6 +35,7 @@ class PortfolioData {
       headline: json['headline'] as String,
       heroTitle: json['heroTitle'] as String,
       location: json['location'] as String,
+      photoUrl: json['photoUrl'] as String,
       summary: json['summary'] as String,
       phone: json['phone'] as String,
       email: json['email'] as String,
@@ -58,6 +60,7 @@ class PortfolioData {
   final String headline;
   final String heroTitle;
   final String location;
+  final String photoUrl;
   final String summary;
   final String phone;
   final String email;
